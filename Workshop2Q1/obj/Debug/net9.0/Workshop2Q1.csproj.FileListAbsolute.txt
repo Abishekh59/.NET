@@ -1,0 +1,14 @@
+/Users/abishekjoshi/Downloads/Workshop2Q1/Workshop2Q1/bin/Debug/net9.0/Workshop2Q1
+/Users/abishekjoshi/Downloads/Workshop2Q1/Workshop2Q1/bin/Debug/net9.0/Workshop2Q1.deps.json
+/Users/abishekjoshi/Downloads/Workshop2Q1/Workshop2Q1/bin/Debug/net9.0/Workshop2Q1.runtimeconfig.json
+/Users/abishekjoshi/Downloads/Workshop2Q1/Workshop2Q1/bin/Debug/net9.0/Workshop2Q1.dll
+/Users/abishekjoshi/Downloads/Workshop2Q1/Workshop2Q1/bin/Debug/net9.0/Workshop2Q1.pdb
+/Users/abishekjoshi/Downloads/Workshop2Q1/Workshop2Q1/obj/Debug/net9.0/Workshop2Q1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/abishekjoshi/Downloads/Workshop2Q1/Workshop2Q1/obj/Debug/net9.0/Workshop2Q1.AssemblyInfoInputs.cache
+/Users/abishekjoshi/Downloads/Workshop2Q1/Workshop2Q1/obj/Debug/net9.0/Workshop2Q1.AssemblyInfo.cs
+/Users/abishekjoshi/Downloads/Workshop2Q1/Workshop2Q1/obj/Debug/net9.0/Workshop2Q1.csproj.CoreCompileInputs.cache
+/Users/abishekjoshi/Downloads/Workshop2Q1/Workshop2Q1/obj/Debug/net9.0/Workshop2Q1.dll
+/Users/abishekjoshi/Downloads/Workshop2Q1/Workshop2Q1/obj/Debug/net9.0/refint/Workshop2Q1.dll
+/Users/abishekjoshi/Downloads/Workshop2Q1/Workshop2Q1/obj/Debug/net9.0/Workshop2Q1.pdb
+/Users/abishekjoshi/Downloads/Workshop2Q1/Workshop2Q1/obj/Debug/net9.0/Workshop2Q1.genruntimeconfig.cache
+/Users/abishekjoshi/Downloads/Workshop2Q1/Workshop2Q1/obj/Debug/net9.0/ref/Workshop2Q1.dll
