@@ -13,11 +13,11 @@ namespace Workshop6
             // Sample list of tour bookings
             List<TourBooking> bookings = new List<TourBooking>
             {
-                new TourBooking { CustomerName = "Anish", Destination = "Paris", Price = 15000, DurationInDay = 5, IsInternational = true },
-                new TourBooking { CustomerName = "Bishal", Destination = "Pokhara", Price = 8000, DurationInDay = 3, IsInternational = false },
-                new TourBooking { CustomerName = "Chitra", Destination = "Kathmandu", Price = 12000, DurationInDay = 6, IsInternational = false },
-                new TourBooking { CustomerName = "Deepak", Destination = "Tokyo", Price = 25000, DurationInDay = 7, IsInternational = true },
-                new TourBooking { CustomerName = "Elina", Destination = "Chitwan", Price = 11000, DurationInDay = 4, IsInternational = false },
+                new TourBooking { CustomerName = "Abishekh", Destination = "Paris", Price = 15000, DurationInDay = 5, IsInternational = true },
+                new TourBooking { CustomerName = "Himanshu", Destination = "Pokhara", Price = 8000, DurationInDay = 3, IsInternational = false },
+                new TourBooking { CustomerName = "Dev", Destination = "Kathmandu", Price = 12000, DurationInDay = 6, IsInternational = false },
+                new TourBooking { CustomerName = "Nikhil", Destination = "Tokyo", Price = 25000, DurationInDay = 7, IsInternational = true },
+                new TourBooking { CustomerName = "Anish", Destination = "Chitwan", Price = 11000, DurationInDay = 4, IsInternational = false },
             };
 
             // Step 1: Filter tours above Rs. 10,000 and duration more than 4 days

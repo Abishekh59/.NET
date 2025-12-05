@@ -40,11 +40,11 @@ namespace Workshop6
             // 4.3 Sorting (OrderBy/OrderByDescending)
             List<Student> students = new List<Student>
             {
-                new Student { Name = "Anish" },
-                new Student { Name = "Bishal" },
-                new Student { Name = "Chitra" },
-                new Student { Name = "Deepak" },
-                new Student { Name = "Elina" }
+                new Student { Name = "Abishekh" },
+                new Student { Name = "Himanshu" },
+                new Student { Name = "Dev" },
+                new Student { Name = "Nikhil" },
+                new Student { Name = "Anish" }
             };
 
             var sortedStudents = students.OrderBy(s => s.Name).ToList();

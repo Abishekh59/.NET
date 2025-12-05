@@ -13,10 +13,10 @@ namespace Workshop6
             // 5.1 Aggregation Operators
             List<CashierSales> salesList = new List<CashierSales>
             {
-                new CashierSales { CashierName = "Ram", SaleAmount = 1500 },
-                new CashierSales { CashierName = "Sita", SaleAmount = 2300 },
-                new CashierSales { CashierName = "Hari", SaleAmount = 1200 },
-                new CashierSales { CashierName = "Gita", SaleAmount = 3100 },
+                new CashierSales { CashierName = "Abishek", SaleAmount = 1500 },
+                new CashierSales { CashierName = "Himanshu", SaleAmount = 2300 },
+                new CashierSales { CashierName = "Dev", SaleAmount = 1200 },
+                new CashierSales { CashierName = "Nikhil", SaleAmount = 3100 },
             };
 
             int totalCashiers = salesList.Count();
